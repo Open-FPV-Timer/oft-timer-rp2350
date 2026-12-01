@@ -1,3 +1,5 @@
+> **Moved.** This code now lives in [Open-FPV-Timer/oft](https://github.com/Open-FPV-Timer/oft/tree/main/timers/rp2350), with its history. This repo is archived and no longer updated. Firmware downloads: [oft.reconfpv.com](https://oft.reconfpv.com/).
+
 # oft-timer-rp2350 — OFT Timer firmware (build B1)
 
 Firmware for the **Waveshare RP2350-POE-ETH** (RP2350A, W6300 Ethernet, PoE module) driving one
